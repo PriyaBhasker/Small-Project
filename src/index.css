@@ -1,0 +1,19 @@
+.bg-success, .bg-dark {
+    background: linear-gradient(45deg rgba(103, 88, 126, 0.872),rgb(97, 158, 158));
+}
+
+/* .bg-danger, .bg-info, .btn-danger{
+    background: linear-gradient(45deg, rgb(203, 95, 112),cyan);
+}
+.bg-danger, .btn-danger{
+    background:linear-gradient(45deg, lightpink,rgb(255, 0, 81))  ;
+}
+
+.bg-sucess,.btn-success{
+    background:linear-gradient(45deg, rgb(21, 181, 128),rgb(251, 230, 72))  ;
+}
+
+.link.active{
+    color: orange;
+    box-shadow: 0 0 5px white;
+} */
